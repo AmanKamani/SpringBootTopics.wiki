@@ -1,5 +1,3 @@
-# Spring Boot Fundamentals
-
 - Core spring boot project will have only: \
 `org.springframework.boot:spring-boot-starter`\
 `org.springframework.boot:spring-boot-starter-test`
